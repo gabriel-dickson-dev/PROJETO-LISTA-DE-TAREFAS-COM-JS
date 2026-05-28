@@ -1,0 +1,110 @@
+*{
+   margin: 0;
+   padding: 0;
+   font-family: 'poppins', sans-serif;
+   color: #005a96;
+   box-sizing: border-box;
+}
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f3f4f6;
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(168, 85, 247, 0.15) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(59, 130, 246, 0.1) 0px, transparent 40%);
+    background-attachment: fixed;
+    padding: 20px;
+}
+.to-do {
+    width: 100%;
+    max-width: 550px;
+    background: #fff ;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius: 10px;
+}
+.to-do h2{
+color: rgb(0, 27, 177);
+display: flex;
+align-items: center;
+margin-bottom: 20px;
+}
+.to-do h2 img{
+    width: 30px;
+    margin-left: 10px;
+}
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #cbe8f0;
+    padding-left: 20px;
+    border-radius: 30px;
+}
+input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+}
+button{
+    border: none;
+    outline: none;
+    padding: 16px  50px;
+    background: #71b7e6;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 40px;
+    transition: 0.5s;
+}
+button:hover{
+    background: #8cc9f0;
+}
+ul li{
+    list-style: none;
+    font-size: 17px;
+    padding: 12px 12px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+}
+
+ul li::before{
+    content: '';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url(images/uncheck.png);
+    background-size: cover;
+    background-position: center;
+    top: 8px;
+    left: 8px;
+}
+ul li.checked{
+    color: rgb(86, 94, 104);
+   text-decoration: line-through;
+}
+ul li.checked::before{
+      background-image: url(images/check.png);
+
+}
+ul li span{
+    position: absolute;
+    right: 0;
+    top:  5px;
+    width: 40px;
+    height: 40px;
+ font-size: 22px;
+    color: rgb(212, 48, 48);
+    line-height: 40px;
+    text-align: center;
+}
+ul li span:hover{
+    background: #cbcdce;
+    transition: 1s;
+    border-radius: 30px;
+}
